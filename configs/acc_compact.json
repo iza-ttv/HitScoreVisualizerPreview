@@ -7,97 +7,97 @@
   "judgments": [
     {
       "threshold": 115,
-      "text": "<size=140%>15</size>",
+      "text": "<size=150%>15</size>",
       "color": [1.0, 1.0, 1.0, 1.0],
       "fade": false
     },
     {
       "threshold": 114,
-      "text": "%B<size=130%>14</size>%A",
+      "text": "%B<size=140%>14</size>%A",
       "color": [0.7, 0.95, 1.0, 0.95],
       "fade": false
     },
     {
       "threshold": 113,
-      "text": "%B<size=130%>13</size>%A",
+      "text": "%B<size=140%>13</size>%A",
       "color": [0.4, 0.9, 0.9, 0.9],
       "fade": false
     },
     {
       "threshold": 112,
-      "text": "%B<size=125%>12</size>%A",
+      "text": "%B<size=130%>12</size>%A",
       "color": [0.0, 0.9, 0.8, 0.85],
       "fade": false
     },
     {
       "threshold": 111,
-      "text": "%B<size=125%>11</size>%A",
+      "text": "%B<size=130%>11</size>%A",
       "color": [0.0, 0.85, 0.6, 0.8],
       "fade": false
     },
     {
       "threshold": 110,
-      "text": "%B<size=125%>10</size>%A",
+      "text": "%B<size=130%>10</size>%A",
       "color": [0.0, 0.8, 0.35, 0.75],
       "fade": false
     },
     {
       "threshold": 109,
-      "text": "%B<size=125%>9</size>%A",
+      "text": "%B<size=130%>9</size>%A",
       "color": [0.2, 0.85, 0.1, 0.7],
       "fade": false
     },
     {
       "threshold": 108,
-      "text": "%B<size=125%>8</size>%A",
+      "text": "%B<size=130%>8</size>%A",
       "color": [0.6, 0.85, 0.0, 0.65],
       "fade": false
     },
     {
       "threshold": 107,
-      "text": "%B<size=125%>7</size>%A",
+      "text": "%B<size=130%>7</size>%A",
       "color": [0.7, 0.85, 0.0, 0.6],
       "fade": false
     },
     {
       "threshold": 106,
-      "text": "%B<size=125%>6</size>%A",
+      "text": "%B<size=130%>6</size>%A",
       "color": [0.75, 0.85, 0.0, 0.55],
       "fade": false
     },
     {
       "threshold": 105,
-      "text": "%B<size=125%>5</size>%A",
+      "text": "%B<size=130%>5</size>%A",
       "color": [0.85, 0.85, 0.0, 0.5],
       "fade": false
     },
     {
       "threshold": 104,
-      "text": "%B<size=125%>4</size>%A",
+      "text": "%B<size=130%>4</size>%A",
       "color": [0.85, 0.75, 0.0, 0.45],
       "fade": false
     },
     {
       "threshold": 103,
-      "text": "%B<size=125%>3</size>%A",
+      "text": "%B<size=130%>3</size>%A",
       "color": [0.9, 0.7, 0.0, 0.4],
       "fade": false
     },
     {
       "threshold": 102,
-      "text": "%B<size=125%>2</size>%A",
+      "text": "%B<size=130%>2</size>%A",
       "color": [0.9, 0.6, 0.0, 0.35],
       "fade": false
     },
     {
       "threshold": 101,
-      "text": "%B<size=125%>1</size>%A",
+      "text": "%B<size=130%>1</size>%A",
       "color": [0.9, 0.45, 0.0, 0.3],
       "fade": false
     },
     {
       "threshold": 100,
-      "text": "%B<size=125%>0</size>%A",
+      "text": "%B<size=130%>0</size>%A",
       "color": [0.9, 0.25, 0.0, 0.25],
       "fade": false
     },
@@ -111,31 +111,31 @@
   "chainHeadJudgments": [
     {
       "threshold": 115,
-      "text": "<size=140%>15</size>",
+      "text": "<size=150%>15</size>",
       "color": [1.0, 1.0, 1.0, 1.0],
       "fade": false
     },
     {
       "threshold": 112,
-      "text": "%B<size=130%>%c</size>  ",
+      "text": "%B<size=140%>%c</size>  ",
       "color": [0.0, 0.9, 0.8, 0.85],
       "fade": true
     },
     {
       "threshold": 109,
-      "text": "%B<size=125%>%c</size>  ",
+      "text": "%B<size=130%>%c</size>  ",
       "color": [0.2, 0.85, 0.1, 0.7],
       "fade": true
     },
     {
       "threshold": 105,
-      "text": "%B<size=125%>%c</size>  ",
+      "text": "%B<size=130%>%c</size>  ",
       "color": [0.85, 0.85, 0.0, 0.5],
       "fade": true
     },
     {
       "threshold": 100,
-      "text": "%B<size=125%>%c</size>  ",
+      "text": "%B<size=130%>%c</size>  ",
       "color": [0.9, 0.25, 0.0, 0.25],
       "fade": true
     },
@@ -147,97 +147,97 @@
     },
     {
       "threshold": 85,
-      "text": "%B<size=140%>15</size>  ",
+      "text": "%B<size=150%>15</size>  ",
       "color": [1.0, 1.0, 1.0, 1.0],
       "fade": false
     },
     {
       "threshold": 84,
-      "text": "%B<size=130%>14</size>  ",
+      "text": "%B<size=140%>14</size>  ",
       "color": [0.7, 0.95, 1.0, 0.95],
       "fade": false
     },
     {
       "threshold": 83,
-      "text": "%B<size=130%>13</size>  ",
+      "text": "%B<size=140%>13</size>  ",
       "color": [0.4, 0.9, 0.9, 0.9],
       "fade": false
     },
     {
       "threshold": 82,
-      "text": "%B<size=125%>12</size>  ",
+      "text": "%B<size=130%>12</size>  ",
       "color": [0.0, 0.9, 0.8, 0.85],
       "fade": false
     },
     {
       "threshold": 81,
-      "text": "%B<size=125%>11</size>  ",
+      "text": "%B<size=130%>11</size>  ",
       "color": [0.0, 0.85, 0.6, 0.8],
       "fade": false
     },
     {
       "threshold": 80,
-      "text": "%B<size=125%>10</size>  ",
+      "text": "%B<size=130%>10</size>  ",
       "color": [0.0, 0.8, 0.35, 0.75],
       "fade": false
     },
     {
       "threshold": 79,
-      "text": "%B<size=125%>9</size>  ",
+      "text": "%B<size=130%>9</size>  ",
       "color": [0.2, 0.85, 0.1, 0.7],
       "fade": false
     },
     {
       "threshold": 78,
-      "text": "%B<size=125%>8</size>  ",
+      "text": "%B<size=130%>8</size>  ",
       "color": [0.6, 0.85, 0.0, 0.65],
       "fade": false
     },
     {
       "threshold": 77,
-      "text": "%B<size=125%>7</size>  ",
+      "text": "%B<size=130%>7</size>  ",
       "color": [0.7, 0.85, 0.0, 0.6],
       "fade": false
     },
     {
       "threshold": 76,
-      "text": "%B<size=125%>6</size>  ",
+      "text": "%B<size=130%>6</size>  ",
       "color": [0.75, 0.85, 0.0, 0.55],
       "fade": false
     },
     {
       "threshold": 75,
-      "text": "%B<size=125%>5</size>  ",
+      "text": "%B<size=130%>5</size>  ",
       "color": [0.85, 0.85, 0.0, 0.5],
       "fade": false
     },
     {
       "threshold": 74,
-      "text": "%B<size=125%>4</size>  ",
+      "text": "%B<size=130%>4</size>  ",
       "color": [0.85, 0.75, 0.0, 0.45],
       "fade": false
     },
     {
       "threshold": 73,
-      "text": "%B<size=125%>3</size>  ",
+      "text": "%B<size=130%>3</size>  ",
       "color": [0.9, 0.7, 0.0, 0.4],
       "fade": false
     },
     {
       "threshold": 72,
-      "text": "%B<size=125%>2</size>  ",
+      "text": "%B<size=130%>2</size>  ",
       "color": [0.9, 0.6, 0.0, 0.35],
       "fade": false
     },
     {
       "threshold": 71,
-      "text": "%B<size=125%>1</size>  ",
+      "text": "%B<size=130%>1</size>  ",
       "color": [0.9, 0.45, 0.0, 0.3],
       "fade": false
     },
     {
       "threshold": 70,
-      "text": "%B<size=125%>0</size>  ",
+      "text": "%B<size=130%>0</size>  ",
       "color": [0.9, 0.25, 0.0, 0.25],
       "fade": false
     },
